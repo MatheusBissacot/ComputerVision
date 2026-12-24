@@ -1,0 +1,33 @@
+[project]
+name = "computer-vision"
+version = "0.1.0"
+requires-python = "==3.13.*"
+dependencies = [
+    "matplotlib>=3.10.1",
+    "numpy>=2.2.4",
+    "opencv-python>=4.11.0.86",
+    "pillow>=11.1.0",
+    "pycocotools>=2.0.10",
+    "pytorch-lightning>=2.5.1.post0",
+    "scikit-learn>=1.6.1",
+    "shapely>=2.2.0",
+    "tensorboard>=2.19.0",
+    "torch>=2.7.0",
+    "torchvision>=0.22.0",
+    "tqdm>=4.67.1",
+    "ultralytics>=8.3.155",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
